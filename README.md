@@ -51,8 +51,8 @@ Now this plugin can created 3 reports:
 
 **For selected job:**
 * Multiple users, single job.
- * Display users permissions for the specified item.
- * Users for the report can be selected using regular expressions.
+* Display users permissions for the specified item.
+* Users for the report can be selected using regular expressions.
 
 ### License
 
