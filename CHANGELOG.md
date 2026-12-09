@@ -1,6 +1,11 @@
 Changelog
 ====
 
+##### 173.v3e39b_de685f1
+
+* add: contributing and update docs (#87) @ayyYoSam
+* Migrate tests to JUnit Jupiter (#88) @strangelookingnerd, @ayyYoSam
+
 ##### 0.5
 
 Release date: Oct 10, 2018
